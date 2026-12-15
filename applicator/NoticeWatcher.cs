@@ -117,12 +117,21 @@ namespace Purify
             catch (ManagementException ex) { log("无法检查旧版提示处理进程：" + ex.Message); }
         }
 
-        internal static void Uninstall(ClientDirectory client)
+        internal static void Uninstall(ClientDirectory client, Action<string> log = null)
         {
             string shortcut = Shortcut(client);
             if (File.Exists(shortcut))
                 File.Delete(shortcut);
             Stop(client);
+            Action<string> report = log ?? Program.Log;
+            try
+            {
+                dynamic shell = Activator.CreateInstance(Type.GetTypeFromProgID("WScript.Shell"));
+                RetireLegacy(client, shell, report);
+            }
+            catch (COMException ex) { report("旧版提示处理器清理未完成：" + ex.Message); }
+            catch (IOException ex) { report("旧版提示处理器清理未完成：" + ex.Message); }
+            catch (UnauthorizedAccessException ex) { report("旧版提示处理器清理未完成：" + ex.Message); }
         }
 
         private static void Stop(ClientDirectory client)

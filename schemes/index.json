@@ -1,104 +1,113 @@
 {
     "format":  1,
-    "generated":  "2026-11-19T10:22:16Z",
+    "generated":  "2026-12-15T04:59:17Z",
     "schemes":  [
                     {
                         "name":  "8.10.3.103",
                         "coreSha256":  "d11d88a8685b326a3f515f4f138aa9b91db3df7c6d90f34d7acd1295cfeebe6b",
-                        "outputSha256":  "e4a34830c29c50fd15af3604d6df104142e994cbbc6771c00dad3b32d918ee95",
+                        "outputSha256":  "35f3f796ebf688ca5df97e909eb4e8bdd3eb41d365c1309f4fba6e6454489e88",
                         "files":  {
                                       "components.json":  "e5ec12dc3777ea660b7eed6c1a696fdebe45c8bf8418d5c5a0aa2130931d13fc",
                                       "files/__nd_purify_main.js":  "3358f580d06409a5dc77ce5cea654ef9d022786b1f1a93d8ece0631a6da45600",
                                       "files/__nd_purify_renderer.js":  "1e7f3bf28e063b6483dc8a051ba562034a5dfc5227aca55a20e0dee4f2a0c1ac",
-                                      "patchset.json":  "c32c60199236603a8e19e5fdb8ccfd04f9b9ce2ae865ff88cff3aa83d1c5b950"
+                                      "patchset.json":  "b5d4e71cde0a603c1b24886822bce85b7608605ba5314d57adf87a0bcde86da7",
+                                      "video-download.json":  "1669995a5b60fef50f50af2baae5c27b33cde717f26c2a259267001aab548efc"
                                   }
                     },
                     {
                         "name":  "8.5.9.102",
                         "coreSha256":  "a83cb7e838bed47e727668cd4db42692ec2f654161779dc5154cf629c3e03b7c",
-                        "outputSha256":  "a0c84b6081c95de1dbab5a5936ffbcf7be55f7b2a387fca8e2b0b1da779d5b8e",
+                        "outputSha256":  "cf36b7d7e7453ab55695424dbf066840acb31ee64c49a705825bf905052fcfcc",
                         "files":  {
                                       "components.json":  "e5ec12dc3777ea660b7eed6c1a696fdebe45c8bf8418d5c5a0aa2130931d13fc",
                                       "files/__nd_purify_main.js":  "3358f580d06409a5dc77ce5cea654ef9d022786b1f1a93d8ece0631a6da45600",
                                       "files/__nd_purify_renderer.js":  "1e7f3bf28e063b6483dc8a051ba562034a5dfc5227aca55a20e0dee4f2a0c1ac",
-                                      "patchset.json":  "ac77d133a06a25c0cfd959b95783c6cbe2fbb6b6aa185c5534241110e08d96c3"
+                                      "patchset.json":  "1b1c0d30de5bcd3d797bc688f6fe55e20f23d15498a2e03b6d2d27309cdf7d34",
+                                      "video-download.json":  "1ae451f980f0011c7f632cf42de61cc1a7858c716d69ee7d1578bf5265d594b6"
                                   }
                     },
                     {
                         "name":  "8.6.8.102",
                         "coreSha256":  "dc76f204c9ae7e5c6ccd16eeb3205d2c9f7a7714b47185b99f382666b8f7c377",
-                        "outputSha256":  "e651bec9f8f50710f60ebf79d879d918491f7418777c46e026b2c9c3a0b8517f",
+                        "outputSha256":  "a527375487c8be4c83c803f8d59c3555b19420419cc6e7b3a11fabc5b3e2f07d",
                         "files":  {
                                       "components.json":  "e5ec12dc3777ea660b7eed6c1a696fdebe45c8bf8418d5c5a0aa2130931d13fc",
                                       "files/__nd_purify_main.js":  "3358f580d06409a5dc77ce5cea654ef9d022786b1f1a93d8ece0631a6da45600",
                                       "files/__nd_purify_renderer.js":  "1e7f3bf28e063b6483dc8a051ba562034a5dfc5227aca55a20e0dee4f2a0c1ac",
-                                      "patchset.json":  "3bb784b03d0a6db92a26165e87ede39732065b030b27c71d4f67cfff6a6d0672"
+                                      "patchset.json":  "1fa563baa87a8bf8e862d2cb1db587dd191ac7021216d5c449be860e8ba4ca4b",
+                                      "video-download.json":  "5b6ec545e63e2964365acffc1c6543a0ad8ea776af75b5df616321aae8123d01"
                                   }
                     },
                     {
                         "name":  "8.7.9.102",
                         "coreSha256":  "c832c7871d155d898ab08363db3e57b4adc653304dc699ada13bff11be81fa64",
-                        "outputSha256":  "288924072857c981cf67636200e9bc3337b05e0438893b73ca03261870d65876",
+                        "outputSha256":  "bf3086d1837adcc12e674cbfd330c818c4a2bf07c993dd69740eececbc3bb13c",
                         "files":  {
                                       "components.json":  "e5ec12dc3777ea660b7eed6c1a696fdebe45c8bf8418d5c5a0aa2130931d13fc",
                                       "files/__nd_purify_main.js":  "3358f580d06409a5dc77ce5cea654ef9d022786b1f1a93d8ece0631a6da45600",
                                       "files/__nd_purify_renderer.js":  "1e7f3bf28e063b6483dc8a051ba562034a5dfc5227aca55a20e0dee4f2a0c1ac",
-                                      "patchset.json":  "57a202658a4e12e3135575fa3b352f2a0ab3dca07d6aa98c939a0ff0fe254a27"
+                                      "patchset.json":  "9bdc458c5a7c3fdcb7942198a5853b839fd25f2dba3b9bf1cdb912d92aea43e2",
+                                      "video-download.json":  "c07907d1bb95aec649b803ffbb663e165463919c275752a47640e990dab38a59"
                                   }
                     },
                     {
                         "name":  "8.8.3.101",
                         "coreSha256":  "0a2a7bbeea5c922f05172d49e2bb54d84c273b1685e6d5187e3cdc0ae02ad604",
-                        "outputSha256":  "5c98f540f045a758ede26f843398b57bee7758970b3db17a5538f3bfd1fc4a81",
+                        "outputSha256":  "8107a26729bb6a5458662f3f53e487b770c202f976fa8a4215629877c4910bc9",
                         "files":  {
                                       "components.json":  "e5ec12dc3777ea660b7eed6c1a696fdebe45c8bf8418d5c5a0aa2130931d13fc",
                                       "files/__nd_purify_main.js":  "3358f580d06409a5dc77ce5cea654ef9d022786b1f1a93d8ece0631a6da45600",
                                       "files/__nd_purify_renderer.js":  "1e7f3bf28e063b6483dc8a051ba562034a5dfc5227aca55a20e0dee4f2a0c1ac",
-                                      "patchset.json":  "80b58055d4e145a4dfa571d65e3d57e9771ee0db364da10e6b36efd9db6ab007"
+                                      "patchset.json":  "396153f43c8d4d9d0fd98738d4feec0eeb25c2cabdfae78a5c02d6b714e09016",
+                                      "video-download.json":  "c77744afe29215698d14c147cbfa3a0e933a2274c884504afcd1e4886f681afa"
                                   }
                     },
                     {
                         "name":  "8.8.6.102",
                         "coreSha256":  "1f6322bae629adb9173dc872912663efe1c125f2896cb4cf38cb05be3f6e3cd4",
-                        "outputSha256":  "9689ff69aed8c40a1cb50f074faaddf9a228e6f7a63a84f3f2b7315ede8123c3",
+                        "outputSha256":  "63ea7dd403dab069cb7dd7f6616b16194659d99a5ef5296c27f1f1ed3b77eb56",
                         "files":  {
                                       "components.json":  "e5ec12dc3777ea660b7eed6c1a696fdebe45c8bf8418d5c5a0aa2130931d13fc",
                                       "files/__nd_purify_main.js":  "3358f580d06409a5dc77ce5cea654ef9d022786b1f1a93d8ece0631a6da45600",
                                       "files/__nd_purify_renderer.js":  "1e7f3bf28e063b6483dc8a051ba562034a5dfc5227aca55a20e0dee4f2a0c1ac",
-                                      "patchset.json":  "c22ddcc439bb63902ede8b1bb078f54c72ae983d9313f41f2227ab6dde19ad3f"
+                                      "patchset.json":  "5e82d16e32a42b3748e447ca21485858111c323dd86a20be1591f3e774ed514e",
+                                      "video-download.json":  "0998a0f8f740b5dfcf6e79cac7ae37ab3b84ceeac4c7c38a2ba6169a2ad34422"
                                   }
                     },
                     {
                         "name":  "8.8.8.101",
                         "coreSha256":  "eaee4eac8b2ca51a8c558ef85c9e579b7bc5fb4e7b5ba008e4794b0fa3ae8576",
-                        "outputSha256":  "94864fe130427cc7e96519c21dfec7f66d2a35fbb6dd385526278593a13253be",
+                        "outputSha256":  "024c1a1812d074215e7e6e5480626ae9929f657349e8fa7388d8d97b0ac6a83b",
                         "files":  {
                                       "components.json":  "e5ec12dc3777ea660b7eed6c1a696fdebe45c8bf8418d5c5a0aa2130931d13fc",
                                       "files/__nd_purify_main.js":  "3358f580d06409a5dc77ce5cea654ef9d022786b1f1a93d8ece0631a6da45600",
                                       "files/__nd_purify_renderer.js":  "1e7f3bf28e063b6483dc8a051ba562034a5dfc5227aca55a20e0dee4f2a0c1ac",
-                                      "patchset.json":  "e203ddcc4152cb8c75eb85cb4dc8c4ba3d9845059091c5a04f6d1355c718598a"
+                                      "patchset.json":  "1b82bbfc5228c17140ff701f2c2ead2a92ff7db4fa07f9896ee96e7c297bc1bc",
+                                      "video-download.json":  "f4921ee048a877333e16cedceae2012d55b64855b3bb0ab18299e922b4937f2e"
                                   }
                     },
                     {
                         "name":  "8.9.2.101",
                         "coreSha256":  "4a7162eef04ecd44413fe427e8268fcecf4b3a03589467437869a2e6ab11655c",
-                        "outputSha256":  "66010edcc3c6fb46d29eba34c933cc22d90a2b05398bf0fd6c3026661e8714ff",
+                        "outputSha256":  "b2e2f88e1adad742219cc1df5b109a53cffdad0f432776f2acd3f88bb44a68f0",
                         "files":  {
                                       "components.json":  "e5ec12dc3777ea660b7eed6c1a696fdebe45c8bf8418d5c5a0aa2130931d13fc",
                                       "files/__nd_purify_main.js":  "3358f580d06409a5dc77ce5cea654ef9d022786b1f1a93d8ece0631a6da45600",
                                       "files/__nd_purify_renderer.js":  "1e7f3bf28e063b6483dc8a051ba562034a5dfc5227aca55a20e0dee4f2a0c1ac",
-                                      "patchset.json":  "e751d9db35c0387a596196d3eb84a96362bf262806f16b5cab7973a28f9e1fbd"
+                                      "patchset.json":  "8b337df346421aed9f6a3d1456edb53a62acc2c80401c6a8de8967d438e3f3d2",
+                                      "video-download.json":  "c2e4d91aef8cb20d17ca481c61fead99c26b8882e6896ea866f251837f0175ac"
                                   }
                     },
                     {
                         "name":  "8.9.7.101",
                         "coreSha256":  "280214b601b9dd28b932879c931d7bc9735bfd39b231e99412327aa3ea8c71c2",
-                        "outputSha256":  "5dc81e11b6fdc4490f1161013522c901a77f9a52fa3836b483fcead6b56f6168",
+                        "outputSha256":  "b9f5b0a91d4d101d11bb8cf83df795bd253078af978bda4152d82a691d66703c",
                         "files":  {
                                       "components.json":  "e5ec12dc3777ea660b7eed6c1a696fdebe45c8bf8418d5c5a0aa2130931d13fc",
                                       "files/__nd_purify_main.js":  "3358f580d06409a5dc77ce5cea654ef9d022786b1f1a93d8ece0631a6da45600",
                                       "files/__nd_purify_renderer.js":  "1e7f3bf28e063b6483dc8a051ba562034a5dfc5227aca55a20e0dee4f2a0c1ac",
-                                      "patchset.json":  "5ba3e851f346a4039dee2d4080597af64a3b94c44ba9896b9d874ea1f4996d6e"
+                                      "patchset.json":  "4ee2cb480ed42ab28c902857537078a7b77e4951931648374cf7a2b81763f4a9",
+                                      "video-download.json":  "15376aacd6264cf039566438e639c6337a346975a00f254fd19f73395b3099f8"
                                   }
                     }
                 ]

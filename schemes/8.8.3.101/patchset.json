@@ -5,7 +5,7 @@
                    "appVersion":  "8.8.3.101",
                    "originalCoreSha256":  "0a2a7bbeea5c922f05172d49e2bb54d84c273b1685e6d5187e3cdc0ae02ad604"
                },
-    "expectedOutputSha256":  "5c98f540f045a758ede26f843398b57bee7758970b3db17a5538f3bfd1fc4a81",
+    "expectedOutputSha256":  "8107a26729bb6a5458662f3f53e487b770c202f976fa8a4215629877c4910bc9",
     "mark":  "/*nd_purify*/",
     "newFiles":  [
                      "__nd_purify_main.js",
@@ -13,6 +13,7 @@
                  ],
     "notApplicable":  [
                           "renderer.ad-side-activity-visible",
+                          "header.chat-background-quota",
                           "toolbar_menu.image-preview-hidden-btns",
                           "toolbar_menu.image-preview-old-ai-nav-static",
                           "main_extra.global-hotkey-skip",
@@ -662,17 +663,17 @@
                     },
                     {
                         "file":  "45.js",
-                        "name":  "filelist_misc.dblclick-download-open 精简: 双击文件 = 下载后打开（主窗口）",
+                        "name":  "filelist_misc.dblclick-download-open 精简: 双击非视频文件 = 下载后打开（主窗口）",
                         "kind":  "literal",
                         "find":  "case 24:if(navigator.onLine||se.app.$networkOnline||",
-                        "repl":  "case 24:/*nd_purify*/if(s.path\u0026\u0026\"/\"===s.path.charAt(0)\u0026\u0026!/^\\/_pcs_\\.(knowledge_subscribe|sharedir_receive)/.test(s.path)){(function(){var __d=!1,__go=function(){if(__d)return;__d=!0;i.addDownloadTask([{md5:s.md5||\"\",size:s.size,is_dir:0,server_path:s.path,from_manual:1,downloadAndEditSwitch:!0}])};try{se.app.$getLocalPathFromDownloadHistory(s.path,function(e,t){if(__d)return;if(0===e\u0026\u0026t\u0026\u0026ay.existsSync(t)){__d=!0;se.app.$openImageViewer(\u0027\"\u0027+t+\u0027\"\u0027);return}__go()})}catch(__e){}setTimeout(__go,1500)})();return n.abrupt(\"return\")}if(navigator.onLine||se.app.$networkOnline||"
+                        "repl":  "case 24:/*nd_purify*/if(s.path\u0026\u0026\"/\"===s.path.charAt(0)\u0026\u0026!/^\\/_pcs_\\.(knowledge_subscribe|sharedir_receive)/.test(s.path)\u0026\u0026!(1===Number(s.category)||(null==s.category\u0026\u0026/\\.(?:wmv|rmvb|mpeg4|mpeg2|flv|avi|3gp|mpga|ts|qt|rm|wmz|wmd|wvx|wmx|wm|mpg|mp4|mkv|mpeg|mov|asf|m4v|m3u8|webm|vob|mts|dat|m3u|mtv|amv|m2ts)$/i.test(s.path)))){(function(){var __d=!1,__go=function(){if(__d)return;__d=!0;i.addDownloadTask([{md5:s.md5||\"\",size:s.size,is_dir:0,server_path:s.path,from_manual:1,downloadAndEditSwitch:!0}])};try{se.app.$getLocalPathFromDownloadHistory(s.path,function(e,t){if(__d)return;if(0===e\u0026\u0026t\u0026\u0026ay.existsSync(t)){__d=!0;se.app.$openImageViewer(\u0027\"\u0027+t+\u0027\"\u0027);return}__go()})}catch(__e){}setTimeout(__go,1500)})();return n.abrupt(\"return\")}if(navigator.onLine||se.app.$networkOnline||"
                     },
                     {
                         "file":  "renderer.js",
-                        "name":  "renderer.preview-download 精简: 预览总入口 = 下载后打开（其它窗口/列表）",
+                        "name":  "renderer.preview-download 精简: 非视频预览 = 下载后打开（其它窗口/列表）",
                         "kind":  "literal",
                         "find":  "preview(e,t){e.previewStartTime=Date.now();",
-                        "repl":  "preview(e,t,__s=i(118).default){/*nd_purify*/try{var __p=e\u0026\u0026(e.server_path||e.path),__f=t\u0026\u0026t.from;if(__p\u0026\u0026\"/\"===String(__p).charAt(0)\u0026\u0026!/^\\/_pcs_\\.(knowledge_subscribe|sharedir_receive)/.test(String(__p))\u0026\u0026!e.from_uk\u0026\u0026!e.fromUk\u0026\u0026!e.shareInfo\u0026\u0026!e.share_info\u0026\u0026!e.sender\u0026\u0026!e.fileUrl\u0026\u0026!e.isChat\u0026\u0026(!__f||(__f!==d.pe\u0026\u0026\"conversation\"!==__f))){var __d=!1,__go=function(){if(__d)return;__d=!0;__s.dispatch(\"downloading/addDownloadTask\",[{md5:e.md5||\"\",size:e.size,is_dir:0,server_path:String(__p),from_manual:1,downloadAndEditSwitch:!0}])};try{R.$getLocalPathFromDownloadHistory(String(__p),function(c,l){if(__d)return;if(0===c\u0026\u0026l\u0026\u0026window.require\u0026\u0026window.require(\"fs\").existsSync(l)){__d=!0;R.$openImageViewer(\u0027\"\u0027+l+\u0027\"\u0027);return}__go()})}catch(__e){}setTimeout(__go,1500);return Promise.resolve({fs_id:e.fs_id})}}catch(__e){}e.previewStartTime=Date.now();"
+                        "repl":  "preview(e,t,__s=i(118).default){/*nd_purify*/try{var __p=e\u0026\u0026(e.server_path||e.path),__f=t\u0026\u0026t.from;if(__p\u0026\u0026\"/\"===String(__p).charAt(0)\u0026\u0026!/^\\/_pcs_\\.(knowledge_subscribe|sharedir_receive)/.test(String(__p))\u0026\u0026!e.from_uk\u0026\u0026!e.fromUk\u0026\u0026!e.shareInfo\u0026\u0026!e.share_info\u0026\u0026!e.sender\u0026\u0026!e.fileUrl\u0026\u0026!e.isChat\u0026\u0026!(1===Number(e.category)||(null==e.category\u0026\u0026/\\.(?:wmv|rmvb|mpeg4|mpeg2|flv|avi|3gp|mpga|ts|qt|rm|wmz|wmd|wvx|wmx|wm|mpg|mp4|mkv|mpeg|mov|asf|m4v|m3u8|webm|vob|mts|dat|m3u|mtv|amv|m2ts)$/i.test(e.path||__p)))\u0026\u0026(!__f||(__f!==d.pe\u0026\u0026\"conversation\"!==__f))){var __d=!1,__go=function(){if(__d)return;__d=!0;__s.dispatch(\"downloading/addDownloadTask\",[{md5:e.md5||\"\",size:e.size,is_dir:0,server_path:String(__p),from_manual:1,downloadAndEditSwitch:!0}])};try{R.$getLocalPathFromDownloadHistory(String(__p),function(c,l){if(__d)return;if(0===c\u0026\u0026l\u0026\u0026window.require\u0026\u0026window.require(\"fs\").existsSync(l)){__d=!0;R.$openImageViewer(\u0027\"\u0027+l+\u0027\"\u0027);return}__go()})}catch(__e){}setTimeout(__go,1500);return Promise.resolve({fs_id:e.fs_id})}}catch(__e){}e.previewStartTime=Date.now();"
                     },
                     {
                         "file":  "45.js",
