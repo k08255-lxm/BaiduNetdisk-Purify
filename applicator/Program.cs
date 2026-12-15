@@ -8,8 +8,8 @@ using System.Windows.Forms;
 [assembly: AssemblyTitle("BaiduNetdisk Purify")]
 [assembly: AssemblyDescription("Apply a signed BaiduNetdisk Purify scheme to a locally installed client.")]
 [assembly: AssemblyProduct("BaiduNetdisk Purify")]
-[assembly: AssemblyVersion("2.1.0.0")]
-[assembly: AssemblyFileVersion("2.1.0.0")]
+[assembly: AssemblyVersion("2.2.0.0")]
+[assembly: AssemblyFileVersion("2.2.0.0")]
 [assembly: TargetFramework(".NETFramework,Version=v4.7.2", FrameworkDisplayName = ".NET Framework 4.7.2")]
 
 namespace Purify

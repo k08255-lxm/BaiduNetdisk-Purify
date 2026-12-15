@@ -45,10 +45,11 @@ module.exports = {
       find: /\{name:"隐私设置",logType:"privacySet",type:1,order:[\w$]+\.Privacy\},/,
       repl: MARK },
 
-    { id: 'settings.menu-backup', legacy: [103, 104, 105], name: '精简: 设置「备份设置」菜单（每份菜单配置）',
+    { id: 'settings.menu-backup', legacy: [103, 104, 105], name: '精简: 设置「备份/自动备份」菜单（每份菜单配置）',
       where: NOT_62, mode: 'each', min: 1,
-      // the entry is the last array element in <= 8.8.8 (no trailing comma; `[..,]` stays valid JS)
-      find: /\{name:"备份设置",logType:"backupSet",type:1,order:[\w$]+\.Backup\},?/,
+      // 8.11.2 renamed the label from 备份设置 to 自动备份 while keeping logType backupSet.
+      // The entry is the last array element in <= 8.8.8 (no trailing comma; `[..,]` stays valid JS).
+      find: /\{name:"(?:备份设置|自动备份)",logType:"backupSet",type:1,order:[\w$]+\.Backup\},?/,
       repl: MARK },
 
     { id: 'settings.hotkey-backup', legacy: [106], name: '精简: 快捷键「自动备份」Alt+B',
@@ -64,6 +65,21 @@ module.exports = {
     { id: 'settings.bubble-backup', legacy: [108], name: '精简: 悬浮球菜单「自动备份」项',
       find: /\{id:"backup",icon:(?:[\w$]+\.a|"[^"]*"),label:"(?:文件夹)?自动备份"(?:,shortcut:this\.getShortcutLabel\("backup"\))?\},/,
       repl: MARK },
+
+    // 8.11.2 adds a new hover bubble menu with hardcoded 库库AI / 自动备份 / 录音纪要 and a configurable
+    // AI知识库 / AI笔记 / AI工具 slot. Keep upload/transfer/recent/screenshot and drop AI or non-core items.
+    { id: 'settings.bubble-ai-entries', feature: 'this.superMenu.show({items:this.menuItems,position:',
+      where: { contains: 'this.superMenu.show({items:this.menuItems,position:' }, mode: 'one',
+      name: '精简: 8.11.2 悬浮球菜单去 AI/自动备份/录音入口',
+      find: /,this\.superMenu\.show\(\{items:this\.menuItems,position:/,
+      repl: m => ',this.menuItems=this.menuItems.filter(function(x){' + MARK + 'return x&&' +
+        JSON.stringify(['genflow', 'backup', 'record', 'ai', 'study', 'ai_tool']) + '.indexOf(x.id)<0}),' + m.slice(1) },
+
+    // 8.11.2 enables a new AI-note / study sidebar for local videos from the server response. Keep its state off.
+    { id: 'settings.video-ai-note-study', where: { contains: 'isShowAiNoteStudyNew=3072===e.errno' }, mode: 'one',
+      name: '精简: 8.11.2 本地视频 AI笔记/简单学习入口',
+      find: /this\.isShowAiNoteStudyNew=3072===e\.errno&&1===e\.tab_switch\|\|0===e\.errno&&1===e\.type,/,
+      repl: 'this.isShowAiNoteStudyNew=' + MARK + '!1,' },
   ],
   dropped: [],
 };

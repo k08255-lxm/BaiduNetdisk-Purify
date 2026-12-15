@@ -21,6 +21,10 @@
 
 | 百度网盘版本 | 官方安装包 | 官方安装包 SHA-256 |
 |---|---|---|
+| 8.11.2.101 x64 | [BaiduNetdisk_8.11.2.101_x64.exe](https://issuepcdn.baidupcs.com/issue/netdisk/yunguanjia/x64/BaiduNetdisk_8.11.2.101_x64.exe) | `99d79584140bd3a4944d3506e3a7a87ddd7d206887e5569a1b0cf94e7c9fab91` |
+| 8.11.2.101 x86 | [BaiduNetdisk_8.11.2.101.exe](https://issuepcdn.baidupcs.com/issue/netdisk/yunguanjia/BaiduNetdisk_8.11.2.101.exe) | `a887e6df70f79a17a8afaa66775d6f9e4b7ddd09c5fd99bb70900a5c075f1b68` |
+| 8.10.5.101 x64 | [BaiduNetdisk_8.10.5.101_x64.exe](https://issuepcdn.baidupcs.com/issue/netdisk/yunguanjia/x64/BaiduNetdisk_8.10.5.101_x64.exe) | `291af5e31f9aeb4d066973558b861c8b94612bc0f844480e524d722fe6ebee0b` |
+| 8.10.5.101 x86 | [BaiduNetdisk_8.10.5.101.exe](https://issuepcdn.baidupcs.com/issue/netdisk/yunguanjia/BaiduNetdisk_8.10.5.101.exe) | `81602fb16a168fcfb7304135981b2d8f4dd64f27dd8ff92c67ee022803044133` |
 | 8.10.3.103 x64 | [BaiduNetdisk_8.10.3.103_x64.exe](https://issuepcdn.baidupcs.com/issue/netdisk/yunguanjia/x64/BaiduNetdisk_8.10.3.103_x64.exe) | `0696430053ba455de47ea5e5567354c4eb74e17ea9940ed6f6a9a9f682dad319` |
 | 8.9.7.101 | [BaiduNetdisk_8.9.7.101.exe](https://issuepcdn.baidupcs.com/issue/netdisk/yunguanjia/BaiduNetdisk_8.9.7.101.exe) | `3673bd43e98af4c93d69fa7e85cf836fc0ef7791229b10d09127e9b4c3970569` |
 | 8.9.2.101 | [BaiduNetdisk_8.9.2.101.exe](https://issuepcdn.baidupcs.com/issue/netdisk/yunguanjia/BaiduNetdisk_8.9.2.101.exe) | `3bb9c6066dee502e8852170ea57cf52b3134c96521dffb6ee3d13d0862fd4086` |
@@ -31,7 +35,9 @@
 | 8.6.8.102 | [BaiduNetdisk_8.6.8.102.exe](https://issuepcdn.baidupcs.com/issue/netdisk/yunguanjia/BaiduNetdisk_8.6.8.102.exe) | `e4f727fa845172a2840254079b6d51f034b5074c2f516de2c0ab4011d27e0811` |
 | 8.5.9.102 | [BaiduNetdisk_8.5.9.102.exe](https://issuepcdn.baidupcs.com/issue/netdisk/yunguanjia/BaiduNetdisk_8.5.9.102.exe) | `fd777350c1eb91b591a312a85d8c918e87e8216102840946f3a13a0a5311d804` |
 
-新工具已对表中的九个原版样本验证在线获取、生成补丁、移动组件和还原。历史客户端实测中，8.9.7.101 覆盖了上传、下载、创建及取消分享和系统程序打开图片，8.10.3.103 x64 覆盖了登录后浏览文件、分享页和转存页。各构建的实际上传、下载及创建分享尚未逐一验证。
+表中 13 个官方安装包对应 11 个不同的 `core.asar` 构建：8.11.2.101 与 8.10.5.101 的 x86/x64 安装包各自共用同一核心方案。8.11.2.101 的安装器改为嵌套 `$PLUGINSDIR\app_stable.7z`，规则已适配其新打包方式、图片预览按钮结构、safebox 懒加载路由、设置菜单改名，并额外移除悬浮球 AI/自动备份/录音入口及本地视频新增的 AI 笔记/学习入口。
+
+新工具已对表中的原版样本验证在线获取、生成补丁、移动组件和还原。历史客户端实测中，8.9.7.101 覆盖了上传、下载、创建及取消分享和系统程序打开图片，8.10.3.103 x64 覆盖了登录后浏览文件、分享页和转存页；8.11.2.101 与 8.10.5.101 的 x86/x64 安装包在隔离副本验证补丁应用、完整性元数据、冷启动到登录页与还原。各构建的实际上传、下载及创建分享尚未逐一验证。
 
 ## 方案修改的内容
 

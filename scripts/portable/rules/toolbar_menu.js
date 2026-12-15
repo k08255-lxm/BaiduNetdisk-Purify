@@ -56,11 +56,13 @@ module.exports = {
         'while(o.length&&o[o.length-1]&&"line"===o[o.length-1].type)o.pop();return o})(this[' + e + '])' },
 
     // ---- image preview (76) -----------------------------------------------------------------------------------
-    // 8.9.7+: hiddenBtnNames computed ends with r.concat(this.excludeBtnNames||[]) -> append the AI / convert button types
+    // 8.9.7+: hiddenBtnNames computed ends with r.concat(this.excludeBtnNames||[]) -> append the AI / convert button types.
+    // 8.11.2 adds a conditional IMG_CONVERT push before the final concat, so match the final concat itself instead of
+    // relying on what immediately precedes it.
     { id: 'toolbar_menu.image-preview-hidden-btns', legacy: [76], mode: 'one', where: { contains: 'excludeBtnNames||[]' },
       name: '图片预览: 去AI/格式转换按钮',
       feature: 'excludeBtnNames',
-      find: new RegExp(String.raw`(?<=(${id})\.BUTTON_TYPE\.SAVE\]\)\),)${id}\.concat\(this\.excludeBtnNames\|\|\[\]\)`),
+      find: new RegExp(String.raw`(${id})\.BUTTON_TYPE\.SAVE\]\)\),[^{}]{0,240}?${id}\.concat\(this\.excludeBtnNames\|\|\[\]\)`),
       repl: (m, P) => m.slice(0, -1) + ',' + MARK + '[' + ['AI_GENFLOW', 'AI_PHOTO', 'OCR', 'IMG_CONVERT', 'IMG_TO_WORD', 'IMG_TO_EXCEL', 'IMG_TO_PDF']
         .map(k => P + '.BUTTON_TYPE.' + k).join(',') + '].filter(Boolean))' },
 

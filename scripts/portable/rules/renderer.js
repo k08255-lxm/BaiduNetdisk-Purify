@@ -104,7 +104,8 @@ module.exports = {
 
     { id: 'renderer.route-safebox', legacy: [99], where: 'renderer.js', name: '精简: safebox route',
       feature: 'path:"/safebox"',
-      find: /\{path:"\/safebox",name:"safebox",component:\(\)=>Promise\.all\(\[(?:[\w$]+\.e\(\d+(?:e\d+)?\),?)+\]\)\.then\((?:[\w$]+\.bind\(null,\d+(?:e\d+)?\)|\(\)=>[\w$]+\(\d+\))\)\},/,
+      // 8.11.2 uses a single dynamic import n.e(id).then(()=>n(id)); keep the older Promise.all form for prior builds.
+      find: /\{path:"\/safebox",name:"safebox",component:\(\)=>(?:Promise\.all\(\[(?:[\w$]+\.e\(\d+(?:e\d+)?\),?)+\]\)\.then\((?:[\w$]+\.bind\(null,\d+(?:e\d+)?\)|\(\)=>[\w$]+\(\d+\))\)|[\w$]+\.e\(\d+(?:e\d+)?\)\.then\(\(\)=>[\w$]+\(\d+\)\))\},/,
       repl: '{path:"/safebox",name:"safebox",redirect:{name:"allFile"}},' + MARK },
   ],
   dropped: [],
